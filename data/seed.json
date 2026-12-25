@@ -1,0 +1,310 @@
+{
+  "stories": [
+    {
+      "id": "redsea",
+      "title": "Red Sea shipping attacks and rerouting",
+      "region": "Middle East",
+      "tags": [
+        "shipping",
+        "trade",
+        "yemen",
+        "suez"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.754Z",
+      "updatedAt": "2026-12-10T23:58:19.754Z"
+    },
+    {
+      "id": "ukraine",
+      "title": "Russia–Ukraine war and ceasefire diplomacy",
+      "region": "Europe",
+      "tags": [
+        "russia",
+        "ukraine",
+        "war",
+        "diplomacy"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "sanctions",
+      "title": "EU and G7 sanctions on Russia",
+      "region": "Europe",
+      "tags": [
+        "russia",
+        "sanctions",
+        "energy",
+        "eu"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "opec",
+      "title": "OPEC+ oil production policy",
+      "region": "Global",
+      "tags": [
+        "oil",
+        "energy",
+        "opec",
+        "russia",
+        "saudi arabia"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "tariffs",
+      "title": "US–China tariffs and export controls",
+      "region": "Asia-Pacific",
+      "tags": [
+        "china",
+        "united states",
+        "trade",
+        "semiconductors"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "taiwan",
+      "title": "Military activity in the Taiwan Strait",
+      "region": "Asia-Pacific",
+      "tags": [
+        "china",
+        "taiwan",
+        "military",
+        "united states"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "chips",
+      "title": "Global semiconductor supply chain",
+      "region": "Global",
+      "tags": [
+        "semiconductors",
+        "taiwan",
+        "supply chain",
+        "trade"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.755Z",
+      "updatedAt": "2026-12-10T23:58:19.755Z"
+    },
+    {
+      "id": "lng",
+      "title": "European energy prices and LNG imports",
+      "region": "Europe",
+      "tags": [
+        "energy",
+        "lng",
+        "eu",
+        "shipping"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.756Z",
+      "updatedAt": "2026-12-10T23:58:19.756Z"
+    },
+    {
+      "id": "gaza",
+      "title": "Israel–Gaza conflict and regional diplomacy",
+      "region": "Middle East",
+      "tags": [
+        "israel",
+        "gaza",
+        "war",
+        "diplomacy"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.757Z",
+      "updatedAt": "2026-12-10T23:58:19.757Z"
+    },
+    {
+      "id": "sudan",
+      "title": "Sudan civil war and humanitarian crisis",
+      "region": "Africa",
+      "tags": [
+        "sudan",
+        "war",
+        "humanitarian"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.757Z",
+      "updatedAt": "2026-12-10T23:58:19.757Z"
+    },
+    {
+      "id": "minerals",
+      "title": "Competition over critical minerals",
+      "region": "Global",
+      "tags": [
+        "minerals",
+        "china",
+        "supply chain",
+        "trade"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.757Z",
+      "updatedAt": "2026-12-10T23:58:19.757Z"
+    },
+    {
+      "id": "nato",
+      "title": "NATO defence spending commitments",
+      "region": "Europe",
+      "tags": [
+        "nato",
+        "defence",
+        "eu",
+        "united states"
+      ],
+      "date": "",
+      "summary": "",
+      "references": [],
+      "createdAt": "2026-12-10T23:58:19.757Z",
+      "updatedAt": "2026-12-10T23:58:19.757Z"
+    }
+  ],
+  "links": [
+    {
+      "a": "opec",
+      "b": "redsea",
+      "influenceAB": 0,
+      "influenceBA": 0.3,
+      "affinity": 0.3,
+      "note": "Shipping risk premia feed into oil prices."
+    },
+    {
+      "a": "lng",
+      "b": "redsea",
+      "influenceAB": 0,
+      "influenceBA": 0.5,
+      "affinity": 0.4,
+      "note": "Rerouting around Africa raises transit time and costs for LNG cargoes."
+    },
+    {
+      "a": "gaza",
+      "b": "redsea",
+      "influenceAB": 0.7,
+      "influenceBA": 0.2,
+      "affinity": 0.6,
+      "note": "Attacks on shipping have been framed as linked to the Gaza war."
+    },
+    {
+      "a": "sanctions",
+      "b": "ukraine",
+      "influenceAB": -0.3,
+      "influenceBA": 0.8,
+      "affinity": 0.9,
+      "note": "War drives sanctions; sanctions aim to constrain war financing."
+    },
+    {
+      "a": "lng",
+      "b": "ukraine",
+      "influenceAB": 0,
+      "influenceBA": 0.6,
+      "affinity": 0.7,
+      "note": "Loss of pipeline gas pushed Europe toward LNG."
+    },
+    {
+      "a": "nato",
+      "b": "ukraine",
+      "influenceAB": 0.3,
+      "influenceBA": 0.8,
+      "affinity": 0.8,
+      "note": "War is the main driver of higher defence spending."
+    },
+    {
+      "a": "opec",
+      "b": "sanctions",
+      "influenceAB": 0.3,
+      "influenceBA": 0.4,
+      "affinity": 0.6,
+      "note": "Price caps and export routes interact with OPEC+ supply decisions."
+    },
+    {
+      "a": "lng",
+      "b": "opec",
+      "influenceAB": 0,
+      "influenceBA": 0.3,
+      "affinity": 0.4,
+      "note": "Oil and gas prices are partly linked through contracts."
+    },
+    {
+      "a": "taiwan",
+      "b": "tariffs",
+      "influenceAB": 0.4,
+      "influenceBA": 0.3,
+      "affinity": 0.5,
+      "note": "Trade and security tensions reinforce each other."
+    },
+    {
+      "a": "chips",
+      "b": "tariffs",
+      "influenceAB": 0.3,
+      "influenceBA": 0.7,
+      "affinity": 0.8,
+      "note": "Export controls target advanced chips and tools."
+    },
+    {
+      "a": "minerals",
+      "b": "tariffs",
+      "influenceAB": 0.4,
+      "influenceBA": 0.5,
+      "affinity": 0.7,
+      "note": "Mineral export curbs are used as trade leverage."
+    },
+    {
+      "a": "chips",
+      "b": "taiwan",
+      "influenceAB": 0.2,
+      "influenceBA": 0.6,
+      "affinity": 0.8,
+      "note": "Taiwan concentrates leading-edge chip fabrication."
+    },
+    {
+      "a": "chips",
+      "b": "minerals",
+      "influenceAB": 0,
+      "influenceBA": 0.4,
+      "affinity": 0.5,
+      "note": "Gallium, germanium and rare earths feed chip supply chains."
+    },
+    {
+      "a": "gaza",
+      "b": "sudan",
+      "influenceAB": 0,
+      "influenceBA": 0,
+      "affinity": 0.2,
+      "note": "Competing for humanitarian attention and Gulf diplomacy."
+    }
+  ]
+}

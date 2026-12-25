@@ -1,0 +1,40 @@
+{
+  "name": "geopol-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Subscription web app that maps how geopolitical stories connect (dual influence + affinity matrix), with AI news ingest, AI scenario analysis and AI market-impact briefs.",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omicron-persei-eight/geopol-graph.git"
+  },
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test --test-concurrency=1 test/",
+    "seed": "node scripts/build-seed.js",
+    "db:up": "docker compose up -d",
+    "import:json": "node scripts/import-json.js",
+    "backtest": "node scripts/backtest.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.6",
+    "fast-xml-parser": "^5.12.1",
+    "helmet": "^8.3.1",
+    "mongodb": "^7.10.0",
+    "openid-client": "^6.9.1",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.0.0",
+    "oauth2-mock-server": "^8.2.3"
+  }
+}
